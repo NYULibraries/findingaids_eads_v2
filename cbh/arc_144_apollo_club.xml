@@ -1,47 +1,60 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd"><eadheader countryencoding="iso3166-1" dateencoding="iso8601" langencoding="iso639-2b" repositoryencoding="iso15511"><eadid url="http://dlib.nyu.edu/findingaids/html/bhs/arc_144_apollo_club/">arc_144_apollo_club</eadid><filedesc><titlestmt><titleproper>Guide to the Apollo Club of Brooklyn programs <num>ARC.144</num></titleproper><author>Weatherly Stephan</author><sponsor>This collection was processed and described as part of the project, "Uncovering the Secrets of Brooklyn's 19th Century Past: Creation to Consolidation," funded by the Council on Library and Information Resources, with additional support from The Gladys Krieble Delmas Foundation.</sponsor></titlestmt><publicationstmt><publisher>Brooklyn Historical Society</publisher><p><date>December 15, 2010</date></p><address><addressline>128 Pierrepont Street</addressline><addressline>Brooklyn 11201</addressline><addressline>cbhreference@bklynlibrary.org</addressline><addressline>URL: <extptr xlink:href="https://www.bklynlibrary.org/cbh" xlink:show="new" xlink:title="https://www.bklynlibrary.org/cbh" xlink:type="simple"/></addressline></address></publicationstmt></filedesc><profiledesc><creation>This finding aid was produced using ArchivesSpace on <date>2023-08-21 11:23:55 +0000</date>.</creation><langusage>English</langusage><descrules>Describing Archives: A Content Standard</descrules></profiledesc></eadheader><archdesc level="collection">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:isbn:1-931666-22-9 https://www.loc.gov/ead/ead.xsd"><eadheader countryencoding="iso3166-1" dateencoding="iso8601" langencoding="iso639-2b" repositoryencoding="iso15511"><eadid url="http://dlib.nyu.edu/findingaids/html/bhs/arc_144_apollo_club/">arc_144_apollo_club</eadid><filedesc><titlestmt><titleproper>Guide to the Apollo Club of Brooklyn collection <num>ARC.144</num></titleproper><author>Weatherly Stephan</author><sponsor>This collection was originally processed and described as part of the project, "Uncovering the Secrets of Brooklyn's 19th Century Past: Creation to Consolidation," funded by the Council on Library and Information Resources, with additional support from The Gladys Krieble Delmas Foundation.</sponsor></titlestmt><publicationstmt><publisher>Center for Brooklyn History</publisher><p><date>December 15, 2010</date></p><address><addressline>128 Pierrepont Street</addressline><addressline>Brooklyn 11201</addressline><addressline>cbhreference@bklynlibrary.org</addressline><addressline>URL: <extptr xlink:href="https://www.bklynlibrary.org/cbh" xlink:show="new" xlink:title="https://www.bklynlibrary.org/cbh" xlink:type="simple"/></addressline></address></publicationstmt></filedesc><profiledesc><creation>This finding aid was produced using ArchivesSpace on <date>2026-12-03 20:46:47 +0000</date>.</creation><langusage>Description is written in: <language langcode="eng" scriptcode="Latn">English, Latin script</language>.</langusage><descrules>Describing Archives: A Content Standard</descrules></profiledesc><revisiondesc><change><date>December 2026</date><item>Reprocessed and finding aid revised by Dee Bowers</item></change></revisiondesc></eadheader><archdesc level="collection">
   <did>
     <repository>
-      <corpname>Brooklyn Historical Society</corpname>
+      <corpname>Center for Brooklyn History</corpname>
     </repository>
-    <unittitle>Apollo Club of Brooklyn programs</unittitle>
+    <unittitle>Apollo Club of Brooklyn collection</unittitle>
     <origination label="Creator">
       <corpname source="local">Apollo Club of Brooklyn (Brooklyn, New York, N.Y.)</corpname>
     </origination>
     <unitid>ARC.144</unitid>
+    <unitid type="aspace_uri">/repositories/3/resources/1370</unitid>
     <physdesc altrender="whole">
-      <extent altrender="materialtype spaceoccupied">0.21 Linear Feet</extent>
-      <extent altrender="carrier">in one half manuscript box.</extent>
+      <extent altrender="materialtype spaceoccupied">0.5 Linear Feet</extent>
+      <extent altrender="carrier">in one manuscript box.</extent>
     </physdesc>
-    <unitdate datechar="creation" normal="1881/1967" type="inclusive">1881-1967</unitdate>
-    <abstract id="aspace_5da8b34d6b3f194caf7932358c85338b" label="Abstract">The Apollo Club of Brooklyn collection dates from 1881 to 1967 and measures 0.21 linear feet. The collection consists of programs, minutes, constitution and bylaws, treasurer's reports, and clippings. Programs in the collection document Apollo Club concerts held at the Brooklyn Academy of Music. Each program provides a list of musical selections for the concert, current officers, committees, and members. Meeting minutes and treasurer's reports record administrative matters of the club, such as decisions about space rental and conductors' salaries.</abstract>
+    <unitdate datechar="creation" normal="1879/1967" type="inclusive">1879-1967</unitdate>
+    <abstract id="aspace_5da8b34d6b3f194caf7932358c85338b">Concert programs, minutes, constitution and bylaws, treasurer's reports, and clippings from and about the Apollo Club of Brooklyn.</abstract>
     <langmaterial>
       <language langcode="eng">English</language>
-.    </langmaterial>
-    <container altrender="Half Manuscript Box Legal" id="aspace_8b93fcacf8841774c21b008ab68663a3" label="Text" type="Box">ARC.144 1 of 1</container>
+    </langmaterial>
+    <container altrender="Full Manuscript Box Legal" id="aspace_2467596281c6789643b04377a6a919c1" label="Mixed Materials" type="Box">1</container>
   </did>
-  <scopecontent id="aspace_8605e06c7f5859c3b746096107f6a39f">
-    <head>Scope and Contents</head>
-<p>The Apollo Club of Brooklyn collection dates from 1885 to 1967 and measures 0.21 linear feet. The collection consists of programs, minutes, constitution and bylaws, treasurer's reports, and clippings. Programs in the collection document Apollo Club concerts held at the Brooklyn Academy of Music. Each program provides a list of musical selections for the concert, current officers, committees, and members. Meeting minutes and treasurer's reports record administrative matters of the club, such as decisions about space rental and conductors' salaries.</p>  </scopecontent>
   <accessrestrict id="aspace_bda1d900a6d02faaed8c7d4889565c86">
     <head>Conditions Governing Access</head>
 <p>Open to researchers without restriction.</p>  </accessrestrict>
-  <prefercite id="aspace_ac3632370649f21fbd3fddb9a4e1d099">
-    <head>Preferred Citation</head>
-<p>Identification of item, date (if known); Apollo Club of Brooklyn programs, ARC.144, Box and Folder number; Brooklyn Historical Society.</p>  </prefercite>
-  <processinfo id="aspace_8e550b340a458e90d30195d28e0a38c8">
-    <head>Processing Information</head>
-<p>Minimally processed to the collection level.</p><p>Material found in repository added to collection by Lena Evers-Hillstrom in October 2018. </p>  </processinfo>
   <acqinfo id="aspace_f00d7d027d8a49ec3777310b833d12d1">
     <head>Immediate Source of Acquisition</head>
-<p>Portions of the collection were the gift of David Harrison Sackett, Mrs. E. Haynes, Jr., Philip Benson, C.L. Smith, and Harriet Stryker-Rodda, dates unknown. Source and date of acquisition of remaining items in the collection are unknown.</p>  </acqinfo>
+<p>Portions of the collection were the gift of David Harrison Sackett in 1980, as well as Mrs. E. Haynes, Jr., Philip Benson, C.L. Smith, and Harriet Stryker-Rodda, dates unknown. Source and date of acquisition of remaining items in the collection are unknown.</p>  </acqinfo>
+  <arrangement id="aspace_af6198e81b051d937cbae0b79a10ead0">
+    <head>Arrangement</head>
+<p>The collection is arranged by type and provenance. Each section is arranged chronologically.</p>  </arrangement>
   <bioghist id="aspace_feb936982a61f8199e24ef0b3821cb3d">
     <head>Historical note</head>
 <p>The Apollo Club of Brooklyn was organized in June 1878 and incorporated in 1879. The Club's organization brought together male singers from the then-City of Brooklyn who enjoyed choir singing and performance. Despite being a male-only choir, female soloists regularly performed with the Apollo Club and many women joined as subscribing members. The club hosted annual seasons of concerts held at the Brooklyn Academy of Music. The club experienced financial difficulties during the 1960s, and its final concert was held in 1966. In total, the Apollo Club of Brooklyn performed 258 concerts over 88 seasons.</p>    <list numeration="arabic" type="ordered">
       <head>Sources</head>
-      <item>Apollo Club of Brooklyn Seventy-Fifth Season Program, 1952; Apollo Club of Brooklyn programs, ARC.144, Box 1; Brooklyn Historical Society.</item>
+      <item>Apollo Club of Brooklyn Seventy-Fifth Season Program, 1952; Apollo Club of Brooklyn collection, ARC.144, Box 1; Brooklyn Public Library, Center for Brooklyn History.</item>
     </list>
   </bioghist>
+  <phystech id="aspace_db68de21a3454c08f6558044b99974cc">
+    <head>Physical Characteristics and Technical Requirements</head>
+<p>If digital surrogates exist, they should be used in place of the originals whenever possible.</p>  </phystech>
+  <prefercite id="aspace_ac3632370649f21fbd3fddb9a4e1d099">
+    <head>Preferred Citation</head>
+<p>Identification of item, date (if known); Apollo Club of Brooklyn collection, ARC.144, Box and Folder number; Brooklyn Public Library, Center for Brooklyn History.</p>  </prefercite>
+  <processinfo id="aspace_8e550b340a458e90d30195d28e0a38c8">
+    <head>Processing Information</head>
+<p>Originally minimally processed to the collection level, this collection was reprocessed and the finding aid revised by Dee Bowers in December 2026. At that time, material from the Brooklyn Historical Society ephemera collection (ARC.272), the Brooklyn Historical Society mixed ephemera collection (ARC.314) and the Brooklyn ephemera collection (BCMS.0007) was added to the collection. Material found in repository added to collection by Lena Evers-Hillstrom in October 2018.</p>  </processinfo>
+  <relatedmaterial id="aspace_d65c90bb68cd90714b008aa308f4272d">
+    <head>Related Materials</head>
+<p>Apollo Club of Brooklyn minute book (2000.016)</p><p>Related photographs in the Brooklyn Daily Eagle photographs (BCMS.0002)</p><p>Dudley Buck photographs (V1997.023)</p><p>Brooklyn clubs collection (ARC.172)</p>  </relatedmaterial>
+  <scopecontent id="aspace_8605e06c7f5859c3b746096107f6a39f">
+    <head>Scope and Contents</head>
+<p>The collection consists of programs, minutes, constitution and bylaws, treasurer's reports, and clippings. Programs in the collection document Apollo Club concerts held at the Brooklyn Academy of Music. Each program provides a list of musical selections for the concert, current officers, committees, and members. Meeting minutes and treasurer's reports record administrative matters of the club, such as decisions about space rental and conductors' salaries.</p>  </scopecontent>
+  <userestrict id="aspace_416c996382300205da4e157c487e3ed3">
+    <head>Conditions Governing Use</head>
+<p>While many items at the Center for Brooklyn History are unrestricted, we do not own reproduction rights to all materials. Be aware of the several kinds of rights that might apply: copyright, licensing and trademarks. The researcher assumes all responsibility for copyright questions.</p>  </userestrict>
   <controlaccess>
     <genreform source="aat">Clippings (information artifacts)</genreform>
     <genreform source="aat">Minutes</genreform>
@@ -49,13 +62,13 @@
     <genreform source="aat">Constitutions</genreform>
     <genreform source="aat">Programs (documents)</genreform>
     <genreform source="aat">Bylaws (administrative records)</genreform>
-    <subject source="lcsh">Choral societies |z New York (State) |z Kings County</subject>
+    <subject source="lcsh">Choral societies -- New York (State) -- Kings County</subject>
     <subject source="lcsh">Clubs -- New York (State) -- Kings County</subject>
-    <subject source="lcsh">Music |z New York (State) |z Kings County</subject>
+    <subject source="lcsh">Music -- New York (State) -- Kings County</subject>
     <genreform source="aat">Concert programs</genreform>
     <corpname source="local">Apollo Club of Brooklyn (Brooklyn, New York, N.Y.)</corpname>
     <corpname rules="aacr" source="naf">Brooklyn Academy of Music</corpname>
   </controlaccess>
-  <dsc/>
+  <dsc><c id="aspace_7609239fdd8a5dd8f30aef6b428d6796" level="file"><did><unittitle>Concert programs</unittitle><unitid type="aspace_uri">/repositories/3/archival_objects/497681</unitid><unitdate datechar="creation" normal="1879/1966" type="inclusive">1879-1966</unitdate></did></c><c id="aspace_9fa3a3ed42d9e18cf0336692c8e67292" level="file"><did><unittitle>David Harrison Sackett Apollo Club records</unittitle><unitid>1983.002</unitid><unitid type="aspace_uri">/repositories/3/archival_objects/497682</unitid><unitdate datechar="creation" normal="1940/1967" type="inclusive">1940-1967</unitdate></did><scopecontent id="aspace_9afbac315251139fe220267f0df57aa4"><head>Scope and Contents</head><p>Photocopied clippings, club constitution and by-laws, correspondence, financial statements and reports, committee meeting minutes, event programs and tickets.</p></scopecontent><separatedmaterial id="aspace_61cbe74ab09901f1f792ac279a8f7456"><head>Separated Materials</head><p>Two concert programs originally with this material, for December 1959 and April 1966, are now interfiled with the other concert programs in the collection.</p></separatedmaterial><acqinfo id="aspace_325011b9b51ba1e38cc58fa2f0ca1173"><head>Immediate Source of Acquisition</head><p>Gift of the Estate of David H. Sackett, 1980.</p></acqinfo></c><c id="aspace_69295da54b0cbc08f17da549eb4b55df" level="item"><did><unittitle>Annual dinner seating list</unittitle><unitid type="aspace_uri">/repositories/3/archival_objects/497683</unitid><unitdate datechar="creation" normal="1950/1950">1950</unitdate></did></c><c id="aspace_cfddc28c28c73c11b8523ddee3c4ea6c" level="item"><did><unittitle>Friends of Apollo list</unittitle><unitid type="aspace_uri">/repositories/3/archival_objects/497684</unitid><unitdate datechar="creation" normal="1966/1966">circa 1966</unitdate></did></c></dsc>
 </archdesc>
 </ead>
