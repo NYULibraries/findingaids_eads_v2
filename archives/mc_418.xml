@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:isbn:1-931666-22-9 https://www.loc.gov/ead/ead.xsd"><eadheader countryencoding="iso3166-1" dateencoding="iso8601" langencoding="iso639-2b" repositoryencoding="iso15511"><eadid countrycode="US" mainagencycode="US-NyNyUA" url="https://findingaids.library.nyu.edu/archives/mc_418">mc_418</eadid><filedesc><titlestmt><titleproper>Guide to the Bulkley Family Collection on the Erastus Walbridge Bulkley Scholarship <num>MC.418</num></titleproper><author>Rachel Searcy</author></titlestmt><publicationstmt><publisher>New York University Archives</publisher><p><date>December 2026</date></p></publicationstmt></filedesc><profiledesc><creation>This finding aid was produced using ArchivesSpace on <date>2026-12-03 20:42:57 UTC</date>.</creation><langusage>Description written in English</langusage><descrules>Describing Archives: A Content Standard</descrules></profiledesc></eadheader><archdesc level="collection">
+  <did>
+    <repository>
+      <corpname>New York University Archives</corpname>
+    </repository>
+    <unittitle>Bulkley Family Collection on the Erastus Walbridge Bulkley Scholarship</unittitle>
+    <origination label="Creator">
+      <famname rules="dacs" source="local">Bulkley Family</famname>
+    </origination>
+    <unitid>MC.418</unitid>
+    <unitid type="aspace_uri">/repositories/6/resources/3642</unitid>
+    <physdesc altrender="whole">
+      <extent altrender="materialtype spaceoccupied">.1 Linear Feet</extent>
+      <extent altrender="carrier">in 5 folders in shared housing</extent>
+    </physdesc>
+    <unitdate datechar="creation" normal="1924/1924">1924, undated</unitdate>
+    <abstract id="aspace_daa84af538bf773e3172666b6944f4a5">Erastus Walbridge Bulkley was a graduate of the New York University School of Commerce, Accounts, and Finance. He served as a partner of Spencer Trask &amp; Co., and lectured on laws and methods of investment banking. The Bulkley Family Collection on the Erastus Walbridge Bulkley Scholarship consists of materials documenting the Bulkley family, with particular emphasis on the life and career of Erastus Walbridge Bulkley, and the scholarship established in his name to a student in the School of Commerce, Accounts, and Finance. Materials include photocopies of newspaper articles and obituaries, reprints of family photographs, and a correspondence documenting the establishment of the scholarship fund.</abstract>
+    <langmaterial id="aspace_33e248d9871cf2850919eba96988ba69">Materials are in English.</langmaterial>
+  </did>
+  <scopecontent id="aspace_44ba80830d731760191b519f91c142e2">
+    <head>Scope and Contents</head>
+<p>The Bulkley Family Collection on the Erastus Walbridge Bulkley Scholarship consists of materials documenting the Bulkley family, with particular emphasis on the life and career of Erastus Walbridge Bulkley, and the scholarship established in his name to a student in the School of Commerce, Accounts, and Finance. Materials include photocopies of newspaper articles and obituaries, reprints of family photographs, and a correspondence documenting the establishment of the scholarship fund.</p>  </scopecontent>
+  <appraisal id="aspace_77369f92f2c7d4f3f9a73e238f288298">
+    <head>Appraisal</head>
+<p>Photocopies of original documents in the collection were appraised out of the collection.</p>  </appraisal>
+  <arrangement id="aspace_e58040765b8d2e5910b8ac434069af52">
+    <head>Arrangement</head>
+<p>Materials are arranged alphabetically.</p>  </arrangement>
+  <accessrestrict id="aspace_989b4fba6c2d77c5ecf66b3bbb26c0be">
+    <head>Conditions Governing Access</head>
+<p>Materials are open without restrictions.</p>  </accessrestrict>
+  <userestrict id="aspace_b63cd38207368fc6decb80f5bfbc84d4">
+    <head>Conditions Governing Use</head>
+<p>This collection is protected by copyright and/or related rights. You are free to use materials in the collection in any way that is permitted by the copyright and related rights legislation that applies to your use. For other uses you need to obtain permission from the rights-holder(s).</p>  </userestrict>
+  <acqinfo id="aspace_b68f3b968ee91cef393927e60dd88a7a">
+    <head>Immediate Source of Acquisition</head>
+<p>Donated by Reginald Bulkley in December 2026; the accession number associated with this gift is 2026.067.</p>  </acqinfo>
+  <prefercite id="aspace_1deddf1526b3642cdda3bb0381a90185">
+    <head>Preferred Citation</head>
+<p>Identification of item, date; Bulkley Family Collection on the Erastus Walbridge Bulkley Scholarship; MC 418; box number; folder number or item identifier; New York University Archives, New York University.</p>  </prefercite>
+  <processinfo id="aspace_fc29f6e3083f9f317c32365e84fd6fc2">
+    <head>Processing Information</head>
+<p>At the time of accessioning, materials were housed in archival folders and boxes, described on the collection-level, and inventoried on the folder-level.</p>  </processinfo>
+  <bioghist id="aspace_e3abbe494fe89e4b48d2552f781a1f42">
+    <head>Biographical Note</head>
+<p>Erastus Walbridge Bulkley was a graduate of the New York University School of Commerce, Accounts, and Finance. He served as a partner of Spencer Trask &amp; Co., and lectured on laws and methods of investment banking. Following his death in 1923, his family established a scholarship in his name.</p>  </bioghist>
+  <controlaccess>
+    <subject source="lcsh">Scholarships.</subject>
+    <subject source="lcsh">Universities and Colleges -- Alumni and alumnae.</subject>
+    <persname rules="dacs" source="local">Bulkley, Erastus Walbridge</persname>
+    <corpname authfilenumber="(lccn)n82028909" source="naf">New York University. School of Commerce, Accounts, and Finance</corpname>
+  </controlaccess>
+  <dsc><c id="aspace_5fe29cf6de01d8ff9295bb099ee8c2dd" level="file"><did><unittitle>Family Photographs</unittitle><unitid type="aspace_uri">/repositories/6/archival_objects/1065817</unitid><unitdate datechar="creation" normal="1924/1924">undated</unitdate><container altrender="Manuscript box - Legal" id="aspace_d187415be65c9aed4812920d2435bd5b" label="Mixed Materials [31142062690832]" type="Box">Shared University Archives 165</container><container id="aspace_463b5ed313509c9e44c309b97e4bda68" parent="aspace_d187415be65c9aed4812920d2435bd5b" type="Folder">8</container></did></c><c id="aspace_03174a094d3891565b9159b27cacfc56" level="file"><did><unittitle>"The Investment Security Business" by Erastus Walbridge Bulkley (Photocopy)</unittitle><unitid type="aspace_uri">/repositories/6/archival_objects/1065818</unitid><unitdate datechar="creation" normal="1924/1924">undated</unitdate><container altrender="Manuscript box - Legal" id="aspace_608d96cdb2e63519ce69274119da22b7" label="Mixed Materials [31142062690832]" type="Box">Shared University Archives 165</container><container id="aspace_cd3ca238bb489d34bb736cc27f69b1d7" parent="aspace_608d96cdb2e63519ce69274119da22b7" type="Folder">9</container></did></c><c id="aspace_4a66c691f9a36cc7942994da8e01281a" level="file"><did><unittitle>Letter about Scholarship</unittitle><unitid type="aspace_uri">/repositories/6/archival_objects/1065819</unitid><unitdate datechar="creation" normal="1924/1924">1924</unitdate><container altrender="Manuscript box - Legal" id="aspace_980008de1a4a19e6ffb4ac73bd3b4da6" label="Mixed Materials [31142062690832]" type="Box">Shared University Archives 165</container><container id="aspace_9efcfe06b1b79dbb845e0ceacee8350b" parent="aspace_980008de1a4a19e6ffb4ac73bd3b4da6" type="Folder">10</container></did></c><c id="aspace_914da104ff1abdac72d4e336c9b3734a" level="file"><did><unittitle>News Coverage of Erastus Walbridge Bulkley</unittitle><unitid type="aspace_uri">/repositories/6/archival_objects/1065820</unitid><unitdate datechar="creation" normal="1924/1924">undated</unitdate><container altrender="Manuscript box - Legal" id="aspace_ce85e1f383d3956bfc3c2e215b34b99f" label="Mixed Materials [31142062690832]" type="Box">Shared University Archives 165</container><container id="aspace_d3e644711c3456380c07dfb55f62076f" parent="aspace_ce85e1f383d3956bfc3c2e215b34b99f" type="Folder">11</container></did></c><c id="aspace_baad838301f871259c0270a37ad3ed8c" level="file"><did><unittitle>Obituaries</unittitle><unitid type="aspace_uri">/repositories/6/archival_objects/1065821</unitid><unitdate datechar="creation" normal="1924/1924">undated</unitdate><container altrender="Manuscript box - Legal" id="aspace_e79d28082a4fb951169830903c58fcdf" label="Mixed Materials [31142062690832]" type="Box">Shared University Archives 165</container><container id="aspace_7cd342686f38a4f6f7ce0df90e35a94a" parent="aspace_e79d28082a4fb951169830903c58fcdf" type="Folder">12</container></did></c></dsc>
+</archdesc>
+</ead>
