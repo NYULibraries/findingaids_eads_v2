@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:isbn:1-931666-22-9 https://www.loc.gov/ead/ead.xsd"><eadheader countryencoding="iso3166-1" dateencoding="iso8601" langencoding="iso639-2b" repositoryencoding="iso15511"><eadid url="http://dlib.nyu.edu/findingaids/html/2024_070">2024_070</eadid><filedesc><titlestmt><titleproper>Guide to the D.A.R. "Women of '76" chapter materials <num>2024.070</num></titleproper><author>Laura Michael under the supervision of Dee Bowers</author></titlestmt><publicationstmt><publisher>Center for Brooklyn History</publisher><p><date>December 2026</date></p><address><addressline>128 Pierrepont Street</addressline><addressline>Brooklyn 11201</addressline><addressline>cbhreference@bklynlibrary.org</addressline><addressline>URL: <extptr xlink:href="https://www.bklynlibrary.org/cbh" xlink:show="new" xlink:title="https://www.bklynlibrary.org/cbh" xlink:type="simple"/></addressline></address></publicationstmt></filedesc><profiledesc><creation>This finding aid was produced using ArchivesSpace on <date>2026-12-17 20:17:29 +0000</date>.</creation><langusage>Description is written in: <language langcode="eng" scriptcode="Latn">English, Latin script</language>.</langusage><descrules>Describing Archives: A Content Standard</descrules></profiledesc></eadheader><archdesc level="collection">
+  <did>
+    <repository>
+      <corpname>Center for Brooklyn History</corpname>
+    </repository>
+    <unittitle>D.A.R. "Women of '76" chapter materials</unittitle>
+    <origination label="Creator">
+      <corpname source="local">Daughters of the American Revolution. Women of 76 chapter (Brooklyn, N.Y.)</corpname>
+    </origination>
+    <unitid>2024.070</unitid>
+    <unitid type="aspace_uri">/repositories/3/resources/2043</unitid>
+    <physdesc altrender="whole">
+      <extent altrender="materialtype spaceoccupied">0.25 Linear Feet</extent>
+      <extent altrender="carrier">In three folders</extent>
+    </physdesc>
+    <unitdate datechar="creation" normal="1906/1939" type="inclusive">1906-1939</unitdate>
+    <abstract id="aspace_66ae06be58268c07bef93149ec60799e">The Daughters of the American Revolution (D.A.R.) "Women of '76" chapter materials consist of materials documenting the charitable work of a D.A.R. chapter in Brooklyn from 1906-1939. The materials especially document the chapter's support of an orphan, Dorothy Madison, among other charitable activities and contributions made during and post-World War I.</abstract>
+    <langmaterial id="aspace_a9e41cf7c06427e6a573e01b31dd6047">Materials in English and French</langmaterial>
+    <container altrender="Full Manuscript Box Legal" id="aspace_aba05050d403ae82a3a84d3c32253d5a" label="Mixed Materials" type="Box">A0088</container>
+  </did>
+  <accessrestrict id="aspace_13f9db93046e3a61805594a9f92fad06">
+    <head>Conditions Governing Access</head>
+<p>Open to researchers without restriction.</p>  </accessrestrict>
+  <acqinfo id="aspace_35f918e71cb5a91bf7fd0a0476306285">
+    <head>Immediate Source of Acquisition</head>
+<p>Immediate source of acquistion is unknown. Formally accessioned in 2024.</p>  </acqinfo>
+  <arrangement id="aspace_29d2e9152e0c86a5907f3777e2bb9a15">
+    <head>Arrangement</head>
+<p>The materials are arranged in three folders: Dorothy Madison Committee correspondence and records; Other correspondence and records; Scrapbook (1912-1924).</p>  </arrangement>
+  <bioghist id="aspace_bb85e205cea44ea2b99188b024349c07">
+    <head>Historical note</head>
+<p>The Women of '76 was a Brooklyn chapter of the National Society Daughters of the American Revolution (D.A.R.). The chapter officially formed on February 2nd, 1901. A group of children of members of the D.A.R. Fort Greene chapter (which formed in 1896) formed a group called "Little Men and Women of '76" and when some of those young women were old enough, they formed their own junior D.A.R. chapter, calling themselves the Women of '76. The chapter frequently held their meetings at Pouch Mansion on Clinton Avenue in Brooklyn. The Women of '76 chapter no longer exists today. Their charitable work included funding a Brooklyn orphan named Dorothy Madison, volunteering with the Red Cross and the National League for Women's Service during World War I, sending money to two French war orphans, and donations to other organizations and initiatives including the Home for Friendless Women and Children (Brooklyn), Memorial Continental Hall (constructed by the national D.A.R. chapter in Washington D.C.), the Berry School (Georgia), the Philippine Scholarship Fund, Tamassee School (South Carolina), the Prison Ship Martyr's Monument in Fort Greene Park, Brooklyn, and more. The Women of '76 were also involved in the dedication of Barkaloo Cemetery in Bay Ridge, Brooklyn in 1923, which contains two headstones for Revolutionary War soldiers.</p>  </bioghist>
+  <prefercite id="aspace_37de91926f663c4a1a9e12c8baa29c4f">
+    <head>Preferred Citation</head>
+<p>Identification of item, date (if known); D.A.R. "Women of '76" chapter materials, 2024.070, Folder; Brooklyn Public Library, Center for Brooklyn History.</p>  </prefercite>
+  <relatedmaterial id="aspace_2d85cdc8c6e0334c37069b02a1e5355f">
+    <head>Related Materials</head>
+<p>Center for Brooklyn History holds the following related materials:</p>
+<p>-Daughters of the American Revolution, Battle Pass Chapter records (1977.294)</p>
+<p>-Sons of the American Revolution, Gen. William Floyd Chapter records (1978.057)</p>
+<p>-Brooklyn clubs collection (ARC.172), Box 3: Daughters of the American Revolution, Fort Greene chapter,1921-1930, inclusive</p>
+<p>-Brooklyn Children's Aid Society records, 1866-1956, inclusive (ARC.129), Series 2: Brooklyn Children's Aid Society Records</p>  </relatedmaterial>
+  <scopecontent id="aspace_0c06794225b8e062773a8f25ad31d8b3">
+    <head>Scope and Contents</head>
+<p>This collection of materials documents the D.A.R. Women of '76 chapter's work and activities from 1906-1939. Materials include a record book, correspondence, personal documents, reports and releases from the chapter, and a scrapbook documenting the chapter's activities from 1912-1924. The scrapbook, whose creator is unknown, includes newspaper clippings, ephemera, and photographs. The materials provide information about some of the chapter's charity work as well as their meetings, events they hosted, and initiatives in which they participated. The record book included in the collection documents the activities of the Dorothy Madison Committee, which supported a Brooklyn orphan named Dorothy Madison (formerly Ethel Ward).</p>  </scopecontent>
+  <userestrict id="aspace_065c6da9f09b5053ee11411e3eb6dce0">
+    <head>Conditions Governing Use</head>
+<p>While many items at the Center for Brooklyn History are unrestricted, we do not own reproduction rights to all materials. Be aware of the several kinds of rights that may apply: copyright, licensing and trademarks. The researcher assumes all responsibility for copyright questions.</p>  </userestrict>
+  <phystech id="aspace_235e346730894b9590264daca75345b3">
+    <head>Physical Characteristics and Technical Requirements</head>
+<p>If digital surrogates exist, they should be used in place of the originals whenever possible.</p>  </phystech>
+  <controlaccess>
+    <geogname source="naf">Brooklyn (New York, N.Y.)</geogname>
+    <genreform source="aat">Correspondence</genreform>
+    <genreform source="aat">Administrative records</genreform>
+    <geogname source="lcsh">Brooklyn Heights (New York, N.Y.)</geogname>
+    <subject source="lcsh">Women -- New York (State) -- Kings County -- Societies and clubs</subject>
+    <subject source="lcsh">Charity organization -- New York (State) -- Kings County</subject>
+    <subject source="lcsh">Patriotism -- United States</subject>
+    <subject source="lcsh">Child welfare -- New York (State) -- Kings County</subject>
+  </controlaccess>
+  <dsc/>
+</archdesc>
+</ead>
