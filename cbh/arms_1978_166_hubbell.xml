@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd"><eadheader countryencoding="iso3166-1" dateencoding="iso8601" findaidstatus="completed" langencoding="iso639-2b" repositoryencoding="iso15511"><eadid url="http://dlib.nyu.edu/findingaids/html/bhs/arms_1978_166_hubbell/">arms_1978_166_hubbell</eadid><filedesc><titlestmt><titleproper>Guide to the William Hubbell scrapbook and photographs <num>1978.166</num></titleproper><author>Matthew Gorham</author><sponsor>This collection was originally processed and described as part of the project, "Uncovering the Secrets of Brooklyn's 19th Century Past: Creation to Consolidation," funded by the Council on Library and Information Resources, with additional support from The Gladys Krieble Delmas Foundation</sponsor></titlestmt><publicationstmt><publisher>Brooklyn Historical Society</publisher><p><date>August 1, 2011</date></p><address><addressline>128 Pierrepont Street</addressline><addressline>Brooklyn 11201</addressline><addressline>cbhreference@bklynlibrary.org</addressline><addressline>URL: <extptr xlink:href="https://www.bklynlibrary.org/cbh" xlink:show="new" xlink:title="https://www.bklynlibrary.org/cbh" xlink:type="simple"/></addressline></address></publicationstmt></filedesc><profiledesc><creation>This finding aid was produced using ArchivesSpace on <date>2023-08-21 11:12:15 +0000</date>.</creation><langusage>Finding aid written in English</langusage><descrules>Describing Archives: A Content Standard</descrules></profiledesc></eadheader><archdesc level="collection">
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:isbn:1-931666-22-9 https://www.loc.gov/ead/ead.xsd"><eadheader countryencoding="iso3166-1" dateencoding="iso8601" langencoding="iso639-2b" repositoryencoding="iso15511"><eadid url="http://dlib.nyu.edu/findingaids/html/bhs/arms_1978_166_hubbell/">arms_1978_166_hubbell</eadid><filedesc><titlestmt><titleproper>Guide to the William Hubbell scrapbook and photographs <num>1978.166</num></titleproper><author>Matthew Gorham</author><sponsor>This collection was originally processed and described as part of the project, "Uncovering the Secrets of Brooklyn's 19th Century Past: Creation to Consolidation," funded by the Council on Library and Information Resources, with additional support from The Gladys Krieble Delmas Foundation</sponsor></titlestmt><publicationstmt><publisher>Center for Brooklyn History</publisher><p><date>August 1, 2011</date></p><address><addressline>128 Pierrepont Street</addressline><addressline>Brooklyn 11201</addressline><addressline>cbhreference@bklynlibrary.org</addressline><addressline>URL: <extptr xlink:href="https://www.bklynlibrary.org/cbh" xlink:show="new" xlink:title="https://www.bklynlibrary.org/cbh" xlink:type="simple"/></addressline></address></publicationstmt></filedesc><profiledesc><creation>This finding aid was produced using ArchivesSpace on <date>2026-12-17 21:30:32 +0000</date>.</creation><langusage>Description is written in: <language langcode="eng" scriptcode="Latn">English, Latin script</language>.</langusage><descrules>Describing Archives: A Content Standard</descrules></profiledesc><revisiondesc><change><date>December 2026</date><item>Revised by Dee Bowers</item></change></revisiondesc></eadheader><archdesc level="collection">
   <did>
     <repository>
-      <corpname>Brooklyn Historical Society</corpname>
+      <corpname>Center for Brooklyn History</corpname>
     </repository>
     <unittitle>William Hubbell scrapbook and photographs</unittitle>
     <origination label="Creator">
@@ -12,6 +12,7 @@
       <corpname rules="dacs" source="local">New York (State). National Guard. Regiment, 47th</corpname>
     </origination>
     <unitid>1978.166</unitid>
+    <unitid type="aspace_uri">/repositories/3/resources/753</unitid>
     <physdesc altrender="whole">
       <extent altrender="materialtype spaceoccupied">1 Linear Feet</extent>
       <extent altrender="carrier">in one manuscript box, one scrapbook, one oversize folder, and one rolled item</extent>
@@ -19,9 +20,9 @@
     <unitdate datechar="creation" normal="1895/1902" type="inclusive">1895-1902</unitdate>
     <abstract id="aspace_733d7fef2ea520405675125548da3e18">The William Hubbell scrapbook and photographs spans the period 1895 to 1902 and contains discharge papers, membership papers/certificate regarding the Military Order of Foreign Wars, promotion notices, newspaper articles, letters, and funeral notices of William Henry Hubbell and other members of the New York State National Guard, 47th Regiment, as well as related photographs.  William Henry Hubbell (1847-1902) was born in New York City and moved to Greenpoint in 1857. The scrapbook and photographs in this collection primarily document the 47th Regiment's occupation of Puerto Rico after the Spanish-American War.</abstract>
     <langmaterial id="aspace_2b7d6660b7350d33c1d9aad1aeb058e5">Materials in English and Spanish.</langmaterial>
-    <container id="aspace_f0e1444f279eb0bff44c54ebf4b67d1f" label="Mixed Materials" type="item">Scrapbook</container>
-    <container altrender="Large Flat Box 3" id="aspace_f339e3f5b8792a38b85f48e58961d26d" label="Mixed Materials" type="Oversize">OS-30</container>
-    <container altrender="Half Manuscript Box Legal" id="aspace_d7983f0eb69f6cfea1ebba19a9ce7ceb" label="Mixed Materials" type="Box">1</container>
+    <container id="aspace_1c51fccbf3f6f0460087a5854d039ac2" label="Mixed Materials" type="item">Scrapbook</container>
+    <container altrender="Large Flat Box 3" id="aspace_8e8ea4217c001959e7104b8e76561bd6" label="Mixed Materials" type="Box">OS-30</container>
+    <container altrender="Half Manuscript Box Legal" id="aspace_cb45c7be63c6f3068fc4062897fad738" label="Mixed Materials" type="Box">1</container>
   </did>
   <accessrestrict id="aspace_94a92813a743d1c11e9bb04da992e331">
     <head>Conditions Governing Access</head>
@@ -43,7 +44,7 @@
 <p>Identification of item, date (if known); William Hubbell scrapbook and photographs, 1978.166, Box and Folder number; Brooklyn Public Library, Center for Brooklyn History.</p>  </prefercite>
   <processinfo id="aspace_13eff623f0ce0560bb12293c738ec4f1">
     <head>Processing Information</head>
-<p>Processed by Matthew Gorham on August 1, 2011. John Zarillo conducted additional work on the collection in October 2015. This work included rehousing the scrapbook in a phase box, placing loose items from the scrapbook in folders, flattening oversize certificates, rehousing a commemorative silk scarf, and enhancing the description of the collection.</p><p>Material found in repository added to collection by Lena Evers-Hillstrom in October 2018. Four folders of photographs under the subject heading "Spanish-American War" in ARC.202 were added to this collection by Dee Bowers in March 2023.</p>  </processinfo>
+<p>Processed by Matthew Gorham on August 1, 2011. Joanna Zarillo conducted additional work on the collection in October 2015. This work included rehousing the scrapbook in a phase box, placing loose items from the scrapbook in folders, flattening oversize certificates, rehousing a commemorative silk scarf, and enhancing the description of the collection.</p><p>Material found in repository added to collection by Lena Evers-Hillstrom in October 2018. Four folders of photographs under the subject heading "Spanish-American War" in ARC.202 were added to this collection by Dee Bowers in March 2023.</p>  </processinfo>
   <scopecontent id="aspace_dfe6a533568e1f334e485e49e14d30ce">
     <head>Scope and Contents</head>
 <p>The William Hubbell scrapbook spans the period 1895 to 1902 and contains discharge papers, membership papers/certificate regarding the Military Order of Foreign Wars, promotion notices, newspaper articles, letters, and funeral notices of William Henry Hubbell and other members of the New York State National Guard, 47th Regiment. </p><p>The collection includes the scrapbook, one folder of loose items which were removed from the scrapbook, two oversized certificates, and one commemorative silk scarf which has been rolled for preservation purposes, along with related photographs.The scrapbook and photographs primarily document the 47th Regiment's occupation of Puerto Rico after the Spanish-American War.</p><p>The folder containing loose items includes four rewards of merits issued to Hubbell's son (also named William) at P.S. 41, which was located at Dean Street and New York Avenue, Brooklyn, New York. It also includes due slips and a certificate issued to Hubbell from the Military Order of Foreign Wars. </p>  </scopecontent>
@@ -52,16 +53,16 @@
 <p>The items in this collection are in the public domain. While many items at the Center for Brooklyn History are unrestricted, we do not own reproduction rights to all materials. Be aware of the several kinds of rights that might apply: copyright, licensing and trademarks. The researcher assumes all responsibility for copyright questions.</p>  </userestrict>
   <controlaccess>
     <genreform source="aat">Military records</genreform>
-    <geogname source="lcsh">United States |x Armed Forces |x Officers</geogname>
+    <geogname source="lcsh">United States -- Armed Forces -- Officers</geogname>
     <geogname source="lcsh">Brooklyn (New York, N.Y.)</geogname>
     <geogname source="lcsh">Puerto Rico</geogname>
     <genreform source="aat">Discharges</genreform>
     <genreform source="aat">Scrapbooks</genreform>
     <genreform source="aat">Clippings (information artifacts)</genreform>
-    <subject source="lcsh">Students |z New York (State) |z Kings County</subject>
+    <subject source="lcsh">Students -- New York (State) -- Kings County</subject>
     <genreform source="aat">Certificates</genreform>
     <genreform source="aat">Rewards of merit</genreform>
-    <subject source="lcsh">Public schools |z New York (State) |z Kings County</subject>
+    <subject source="lcsh">Public Schools -- New York (State) -- Kings County</subject>
     <subject source="lcsh">Spanish-American War, 1898</subject>
     <corpname rules="dacs" source="local">P.S. 41 (Brooklyn, New York, N.Y.)</corpname>
     <persname rules="dacs" source="local">Hubbell, William Henry</persname>
