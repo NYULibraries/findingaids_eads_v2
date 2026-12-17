@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:isbn:1-931666-22-9 https://www.loc.gov/ead/ead.xsd"><eadheader countryencoding="iso3166-1" dateencoding="iso8601" langencoding="iso639-2b" repositoryencoding="iso15511"><eadid url="http://dlib.nyu.edu/findingaids/html/2024_066">2024_066</eadid><filedesc><titlestmt><titleproper>Guide to the Constance Elizabeth Doyle debutante materials <num>2024.066</num></titleproper><author>Laura Michael under the supervision of Dee Bowers</author></titlestmt><publicationstmt><publisher>Center for Brooklyn History</publisher><p><date>November 2026</date></p><address><addressline>128 Pierrepont Street</addressline><addressline>Brooklyn 11201</addressline><addressline>cbhreference@bklynlibrary.org</addressline><addressline>URL: <extptr xlink:href="https://www.bklynlibrary.org/cbh" xlink:show="new" xlink:title="https://www.bklynlibrary.org/cbh" xlink:type="simple"/></addressline></address></publicationstmt></filedesc><profiledesc><creation>This finding aid was produced using ArchivesSpace on <date>2026-12-17 17:41:55 +0000</date>.</creation><langusage>Description is written in: <language langcode="eng" scriptcode="Latn">English, Latin script</language>.</langusage><descrules>Describing Archives: A Content Standard</descrules></profiledesc></eadheader><archdesc level="collection">
+  <did>
+    <repository>
+      <corpname>Center for Brooklyn History</corpname>
+    </repository>
+    <unittitle>Constance Elizabeth Doyle debutante materials</unittitle>
+    <origination label="source">
+      <persname role="dnr" source="local">Elsner, Diane</persname>
+    </origination>
+    <origination label="Creator">
+      <persname source="local">Ballard, Constance Elizabeth Doyle</persname>
+    </origination>
+    <unitid>2024.066</unitid>
+    <unitid type="aspace_uri">/repositories/3/resources/2039</unitid>
+    <physdesc altrender="whole">
+      <extent altrender="materialtype spaceoccupied">0.25 Linear feet</extent>
+      <extent altrender="carrier">In one folder and one bound volume</extent>
+    </physdesc>
+    <unitdate datechar="creation" normal="1949/1950" type="inclusive">1949-1950</unitdate>
+    <abstract id="aspace_cd3129a7de87a411d8938552e3a69fab">The Constance Elizabeth Doyle debutante materials comprise materials relating to the debutante season from 1949-1950. The bulk of materials pertain specifically to the debutante season in Brooklyn Heights, New York and Constance Elizabeth Doyle herself, including photographs and ephemera.</abstract>
+    <langmaterial>
+      <language langcode="eng">English</language>
+    </langmaterial>
+    <container altrender="Half Manuscript Box Letter" id="aspace_69d6e11deb8ae3f6ab09fdc79cb94de5" label="Mixed Materials" type="Box">1</container>
+  </did>
+  <accessrestrict id="aspace_74efe66a4a6db3f0726fbc2562cf0aa5">
+    <head>Conditions Governing Access</head>
+<p>Open to researchers without restriction.</p>  </accessrestrict>
+  <arrangement id="aspace_3c469442775be71735ea54a62ec94e25">
+    <head>Arrangement</head>
+<p>The materials are all arranged in one folder, aside from the bound volume which remains separate.</p>  </arrangement>
+  <bioghist id="aspace_028b3a4b9f69baf2ccf17a9d29fb3440">
+    <head>Biographical note</head>
+<p>Constance Elizabeth Doyle Ballard (1931-2020) was born in Brooklyn to Frank and Virginia Doyle and grew up in Brooklyn Heights at 77 Remsen Street. Her father, Frank Doyle, owned a terrazzo and mosaics flooring company, Doyle-Riggs Company, Inc., which, at one point, was located at 824 62nd Street in Brooklyn. Constance Doyle graduated from the Packer Collegiate Institute in 1949 and attended Smith College in Northampton, Massachussetts. She was involved in various organizations including: the Settlement House, the Brooklyn Home for Children, Colony House, the Junior Auxiliary of the Orphan Asylum Society of the City of Brooklyn, and the Junior League of Brooklyn. Doyle made her debut in 1949 at the Debutante Assembly's Yuletide Ball held at the Hotel St. George. In 1951 she married James Ballard. The couple eventually moved to Connecticut where they resided for the rest of their lives.</p>  </bioghist>
+  <prefercite id="aspace_ebc750eac9c5f4b8f1c494e30b060246">
+    <head>Preferred Citation</head>
+<p>Identification of item, date (if known); Constance Elizabeth Doyle debutante materials, 2024.066; Brooklyn Public Library, Center for Brooklyn History.</p>  </prefercite>
+  <relatedmaterial id="aspace_61df9865815e730d991a8091d0d0352a">
+    <head>Related Materials</head>
+<p>Center for Brooklyn History holds the following related collections:</p>
+<p>-Packer Collegiate Institute records (2014.019)</p>
+<p>-Hotel St. George collection (ARC.100)</p>
+<p>-Junior League of Brooklyn records (ARC.304)</p>  </relatedmaterial>
+  <scopecontent id="aspace_d9037db6132fc6e378ebf56aa4865904">
+    <head>Scope and Contents</head>
+<p>This collection of materials documents the 1949-1950 debutante season in Brooklyn in which Constance Elizabeth Doyle debuted and participated. Materials include photographs of debutantes and dances at the Hotel St. George, ephemera from the season, one newspaper clipping, and Doyle's bound Debutante Register from 1949-1950. The register features photographs, names, and other biographical info about select debutantes from across the United States, and has ads for various wedding- and debutante-related businesses from various cities. Doyle is one of the debutantes featured in this register.</p>  </scopecontent>
+  <userestrict id="aspace_5057ee9c1bf1efc36161c4c33e2f64fc">
+    <head>Conditions Governing Use</head>
+<p>While many items at the Center for Brooklyn History are unrestricted, we do not own reproduction rights to all materials. Be aware of the several kinds of rights that may apply: copyright, licensing and trademarks. The researcher assumes all responsibility for copyright questions.</p>  </userestrict>
+  <phystech id="aspace_672d4ee767493408dd2e5a7d8c8630b3">
+    <head>Physical Characteristics and Technical Requirements</head>
+<p>If digital surrogates exist, they should be used in place of the originals whenever possible.</p>  </phystech>
+  <processinfo id="aspace_5668ad9ec35ff28c2041095ae1bcb685">
+    <head>Processing Information</head>
+<p>Collection was accessioned in 2024 and processed by Laura Michael in November 2026.</p>  </processinfo>
+  <controlaccess>
+    <geogname source="lcsh">Brooklyn Heights (New York, N.Y.)</geogname>
+    <geogname source="lcsh">Connecticut</geogname>
+    <subject source="lcsh">Debutantes</subject>
+    <subject source="lcsh">Women -- Societies and clubs</subject>
+    <genreform source="aat">Printed ephemera</genreform>
+    <genreform source="aat">Invitations</genreform>
+    <genreform source="aat">Photographs</genreform>
+    <persname role="dnr" source="local">Elsner, Diane</persname>
+  </controlaccess>
+  <dsc/>
+</archdesc>
+</ead>
