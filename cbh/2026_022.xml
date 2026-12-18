@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:isbn:1-931666-22-9 https://www.loc.gov/ead/ead.xsd"><eadheader countryencoding="iso3166-1" dateencoding="iso8601" langencoding="iso639-2b" repositoryencoding="iso15511"><eadid url="http://dlib.nyu.edu/findingaids/html/bhs/2026_022">2026_022</eadid><filedesc><titlestmt><titleproper>Guide to the Fannie Zimmer certificates and photographs <num>2026.022</num></titleproper><author>Dee Bowers</author></titlestmt><publicationstmt><publisher>Center for Brooklyn History</publisher><p><date>December 2026</date></p><address><addressline>128 Pierrepont Street</addressline><addressline>Brooklyn 11201</addressline><addressline>cbhreference@bklynlibrary.org</addressline><addressline>URL: <extptr xlink:href="https://www.bklynlibrary.org/cbh" xlink:show="new" xlink:title="https://www.bklynlibrary.org/cbh" xlink:type="simple"/></addressline></address></publicationstmt></filedesc><profiledesc><creation>This finding aid was produced using ArchivesSpace on <date>2026-12-18 21:39:18 +0000</date>.</creation><langusage>Description is written in: <language langcode="eng" scriptcode="Latn">English, Latin script</language>.</langusage></profiledesc></eadheader><archdesc level="collection">
+  <did>
+    <repository>
+      <corpname>Center for Brooklyn History</corpname>
+    </repository>
+    <unittitle>Fannie Zimmer certificates and photographs</unittitle>
+    <unitid>2026.022</unitid>
+    <unitid type="aspace_uri">/repositories/3/resources/2045</unitid>
+    <physdesc altrender="whole">
+      <extent altrender="materialtype spaceoccupied">0.08 Linear Feet</extent>
+      <extent altrender="carrier">in one folder</extent>
+    </physdesc>
+    <unitdate datechar="creation" normal="1920/1939" type="inclusive">circa 1920s-1930s</unitdate>
+    <abstract id="aspace_86909d326e37aa9a48149f4b21245d44">Three photographs and two certificates of Fannie Zimmer. The certificates are from J.H.S. 84 Glenmore and Samuel Tilden High School.</abstract>
+    <langmaterial>
+      <language langcode="eng">English</language>
+    </langmaterial>
+    <container altrender="Full Manuscript Box Legal" id="aspace_109ee756fd3b1d569c9d2408174224e3" label="Mixed Materials" type="Box">A0045</container>
+  </did>
+  <accessrestrict id="aspace_93619a82266a3e66465227747b9cda90">
+    <head>Conditions Governing Access</head>
+<p>Open to researchers without restriction.</p>  </accessrestrict>
+  <acqinfo id="aspace_20417e535d853d3f8342add66fa416d3">
+    <head>Immediate Source of Acquisition</head>
+<p>Date and source of acquisition unknown. Formally accessioned in 2026.</p>  </acqinfo>
+  <arrangement id="aspace_959f80b4adba55009abbb9eb64fdef09">
+    <head>Arrangement</head>
+<p>This small collection is housed in a single folder with no particular arrangement.</p>  </arrangement>
+  <phystech id="aspace_cd15bfb1771b3f8202be4e028eee7421">
+    <head>Physical Characteristics and Technical Requirements</head>
+<p>If digital surrogates exist, they should be used in place of the originals whenever possible.</p>  </phystech>
+  <prefercite id="aspace_fe690bcd5b6964b8f345a880c81e26bf">
+    <head>Preferred Citation</head>
+<p>Identification of item, date (if known); Fannie Zimmer certificates and photographs, 2026.022,; Brooklyn Public Library, Center for Brooklyn History.</p>  </prefercite>
+  <processinfo id="aspace_42c22299b5cca9edf8267f62f00261c1">
+    <head>Processing Information</head>
+<p>Found in collection, accessioned and processed by Dee Bowers in December 2026.</p>  </processinfo>
+  <relatedmaterial id="aspace_40b096564ea7c88684f30281f507c39f">
+    <head>Related Materials</head>
+<p>Brooklyn schools collection (CBHM.0006)</p><p>Bella Gordon P.S. 64 collection (BCMS.0042)</p><p>P.S. 50 John D. Wells School certificates and photograph (1991.005)</p><p>Faithe Weisblatt school materials collection (CBHM.0015)</p>  </relatedmaterial>
+  <scopecontent id="aspace_a01bc841779115e7e961411a29813bb7">
+    <head>Scope and Contents</head>
+<p>Three photographs and two certificates of Fannie Zimmer. The certificates are an honor certificate from Glenmore Junior High School (P.S. 84), 1929 and and a certificate of election to Arista from Samuel Tilden High School, 1932. The photographs are black and white and show Zimmer at various ages. In one she is wearing a mortarboard with an attached tassel.</p>  </scopecontent>
+  <userestrict id="aspace_6415fd5967091447de0938d5debf64a0">
+    <head>Conditions Governing Use</head>
+<p>While many items at the Center for Brooklyn History are unrestricted, we do not own reproduction rights to all materials. Be aware of the several kinds of rights that might apply: copyright, licensing and trademarks. The researcher assumes all responsibility for copyright questions.</p>  </userestrict>
+  <controlaccess>
+    <subject source="lcsh">Public Schools</subject>
+    <subject source="lcsh">Schools -- New York (State) -- Kings County</subject>
+    <subject source="lcsh">Public Schools -- New York (State) -- New York</subject>
+    <subject source="lcsh">Public Schools -- New York (State) -- Kings County</subject>
+    <genreform source="aat">Certificates</genreform>
+    <subject source="lcsh">Education</subject>
+    <genreform source="aat">Black-and-white prints (photographs)</genreform>
+    <genreform source="aat">Photographs</genreform>
+    <subject source="lcsh">Portrait photography</subject>
+    <genreform source="aat">Studio portraits</genreform>
+    <persname source="local">Zimmer, Fannie</persname>
+  </controlaccess>
+  <dsc/>
+</archdesc>
+</ead>
